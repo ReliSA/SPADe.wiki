@@ -1,2 +1,4 @@
-Welcome to the SPADe wiki!
-test wiki
+Other tools for consideration:
+* Bitbucket
+* Lauchpad
+* Phabricator
